@@ -1,7 +1,7 @@
 # Implementation of the RAG Architecture on Research Thesis
 ## Problem Statement
 
-I wrote a thesis for the completion of my undergraduate degree titled; "STORAGE OF PERISHABLE FOOD USING AN IMPROVISED MODIFIED 
+I wrote a thesis for the completion of my undergraduate degree titled "STORAGE OF PERISHABLE FOOD USING AN IMPROVISED MODIFIED 
 ATMOSPHERIC STORAGE METHOD", in 2023. Now that RAG systems have become quite popular, what if I could make a RAG system trained to answer questions specifically on my thesis?
 
 ## DATA SOURCE

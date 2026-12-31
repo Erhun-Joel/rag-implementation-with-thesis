@@ -61,8 +61,10 @@ def retrieving_function(y):
 # Using gemini-3.6-flash free tier model
 model_querying = ChatGoogleGenerativeAI(
     model = 'gemini-3.6-flash',
-    temperature = 0,
-    api_key = environ['GEMINI_API_KEY']
+    temperature = None,
+    api_key = environ['GEMINI_API_KEY'],
+    thinking_level = 'minimal',
+    max_retries = 0
 )
 
 # ---------------------------- Putting everything together to form RAG Chain -------------------------
@@ -91,17 +93,3 @@ rag_chain = (
     | prompt
     | model_querying
 )
-
-# Create a function taking input from the console to run rag function
-feedback = ""
-
-while True:
-    print("Kindly input your question here: \n")
-    feedback = input()
-
-    if (feedback == 'exit'): break
-
-    response = rag_chain.invoke(feedback)
-    print('\n')
-    print(Markdown(response.text))
-    print('\n')
